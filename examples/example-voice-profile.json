@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "name": "hinglish-tutorial-example",
+  "created": "2026-12-31",
+  "description": "An energetic Hinglish tutorial voice: masculine, higher pitched and fast, with firm falling phrase endings. The sound is bright and heavily compressed, over background music.",
+  "source": {
+    "file": "reference-reel.mp4",
+    "analysed_section_s": [
+      0,
+      60.0
+    ],
+    "provider_identified": null
+  },
+  "voice": {
+    "presentation": "masculine",
+    "perceived_age": "Adult. An estimate, because age cannot be measured from this recording",
+    "language": "hi",
+    "accent": "Indian, mixing Hindi and English. The region is not determined",
+    "pitch": {
+      "label": "high",
+      "median_hz": 152.7,
+      "p10_hz": 103.6,
+      "p90_hz": 230.6,
+      "variation_semitones": 5.19,
+      "phrase_ending_semitones": -6.32,
+      "phrases_ending_higher_pct": 12.0
+    },
+    "pace": {
+      "label": "fast",
+      "words_per_minute": 199,
+      "syllables_per_s": 4.2,
+      "phrases": 17,
+      "mean_phrase_s": 3.28
+    },
+    "tone": [
+      "energetic and expressive",
+      "instructional",
+      "bright and crisp"
+    ],
+    "texture": [
+      "texture unclear because of background music"
+    ],
+    "emotional_delivery": "energetic and expressive"
+  },
+  "delivery": {
+    "pronunciation": [
+      "Write Hindi words in Devanagari, and English or tech words in Latin script.",
+      "Keep everyday English words inside Hindi sentences, such as setup, download, install and step by step.",
+      "Write numbers as spoken words, such as 'step two'."
+    ],
+    "pauses": [
+      "Few, short pauses: about 16.0 per minute, typically 0.23 s, longest 0.45 s.",
+      "Phrases average 3.28 s.",
+      "Leave no long silences. Use commas for quick breaths and full stops for firm endings."
+    ],
+    "phrase_endings": "falling, confident"
+  },
+  "audio_quality": {
+    "integrated_lufs": -14.2,
+    "loudness_range_lu": 1.5,
+    "true_peak_dbfs": -2.3,
+    "background_music_or_noise": true,
+    "voice_above_background_db": 5.0,
+    "bandwidth_hz": 11047.0,
+    "compression": "heavy"
+  },
+  "tts": {
+    "provider": "gemini",
+    "voice_id": "en-in-advisor-1",
+    "voice_name": "en-in-advisor-1",
+    "model": "gemini-3.8-flash-tts",
+    "settings": {},
+    "tempo": 1.1,
+    "loudness_lufs": -16,
+    "max_pause_s": 0.45
+  },
+  "alternatives": [
+    {
+      "provider": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice_id": "en-in-storyteller-11",
+      "voice_name": "en-in-storyteller-11",
+      "score": 48.8,
+      "verdict": "similar style, different voice",
+      "timbre_similarity": 0.46,
+      "difference": {
+        "pitch_semitones": -3.8,
+        "variation_semitones": -0.5,
+        "presence_db": -3.1,
+        "pace_pct": -11.1,
+        "pause_share_pct": 13.1
+      }
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice_id": "en-in-advisor-1",
+      "voice_name": "en-in-advisor-1",
+      "score": 48.3,
+      "verdict": "similar style, different voice",
+      "timbre_similarity": 0.5,
+      "difference": {
+        "pitch_semitones": -5.2,
+        "variation_semitones": -0.5,
+        "presence_db": -3.5,
+        "pace_pct": -11.1,
+        "pause_share_pct": 14.5
+      }
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice_id": "en-in-commercial-1",
+      "voice_name": "en-in-commercial-1",
+      "score": 45.8,
+      "verdict": "similar style, different voice",
+      "timbre_similarity": 0.38,
+      "difference": {
+        "pitch_semitones": -2.8,
+        "variation_semitones": -0.3,
+        "presence_db": -4.4,
+        "pace_pct": 3.0,
+        "pause_share_pct": 11.2
+      }
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.8-flash-lite-tts",
+      "voice_id": "en-in-tutor-4",
+      "voice_name": "en-in-tutor-4",
+      "score": 45.1,
+      "verdict": "similar style, different voice",
+      "timbre_similarity": 0.39,
+      "difference": {
+        "pitch_semitones": -3.8,
+        "variation_semitones": -0.7,
+        "presence_db": -1.3,
+        "pace_pct": -3.0,
+        "pause_share_pct": 12.2
+      }
+    }
+  ],
+  "match": {
+    "score": 48.3,
+    "verdict": "similar style, different voice",
+    "timbre_similarity": 0.5,
+    "difference": {
+      "pitch_semitones": -5.2,
+      "variation_semitones": -0.5,
+      "presence_db": -3.5,
+      "pace_pct": -11.1,
+      "pause_share_pct": 14.5
+    }
+  },
+  "sample_script": "दोस्तों, अगर आपका काम रोज़ late होता है, तो ये video आपके लिए है। Step one, अपने phone में calendar app open करो। Step two, हर task के लिए एक reminder set करो। और step three, सुबह सिर्फ पाँच minute में पूरा दिन plan कर लो। Try करके comment में बताना, कैसा लगा!",
+  "needs_listening_check": [
+    "perceived_age",
+    "accent",
+    "tone",
+    "pronunciation"
+  ],
+  "rights": "Matches a stock voice by its characteristics. Do not clone the original speaker without their written consent."
+}

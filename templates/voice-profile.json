@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "name": "my-voice",
+  "created": "YYYY-MM-DD",
+  "description": "One or two sentences a person can picture.",
+  "source": {
+    "file": null,
+    "analysed_section_s": null,
+    "provider_identified": null
+  },
+  "voice": {
+    "presentation": "masculine, feminine or unclear",
+    "perceived_age": "a broad band, marked as an estimate",
+    "language": "hi",
+    "accent": "for example: Indian, mixing Hindi and English",
+    "pitch": {
+      "label": "low, medium or high",
+      "median_hz": null,
+      "variation_semitones": null
+    },
+    "pace": {
+      "label": "slow, medium or fast",
+      "words_per_minute": null
+    },
+    "tone": [
+      "energetic",
+      "friendly"
+    ],
+    "texture": [
+      "clear"
+    ],
+    "emotional_delivery": "for example: enthusiastic and confident"
+  },
+  "delivery": {
+    "pronunciation": [
+      "Rules a script writer can follow"
+    ],
+    "pauses": [
+      "How often and how long"
+    ],
+    "phrase_endings": "falling, level or rising"
+  },
+  "audio_quality": null,
+  "tts": {
+    "provider": null,
+    "voice_id": null,
+    "voice_name": null,
+    "model": null,
+    "settings": {},
+    "tempo": 1.0,
+    "loudness_lufs": -16,
+    "max_pause_s": 0.5
+  },
+  "alternatives": [],
+  "match": null,
+  "sample_script": "",
+  "needs_listening_check": [
+    "perceived_age",
+    "accent",
+    "tone",
+    "pronunciation"
+  ],
+  "rights": "Matches a stock voice by its characteristics. Do not clone the original speaker without their written consent."
+}

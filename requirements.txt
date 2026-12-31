@@ -1,0 +1,7 @@
+# Installed by scripts/setup_env.py into a private environment.
+numpy>=1.26
+praat-parselmouth>=0.4.5
+faster-whisper>=1.1
+sherpa-onnx>=1.12
+edge-tts>=7.2
+imageio-ffmpeg>=0.6
